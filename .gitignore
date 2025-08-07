@@ -1,0 +1,10 @@
+# ignore python virtual environment
+venv/
+
+# ignore datasets and large model files
+dataset/
+*.keras
+
+# ignore system files
+__pycache__/
+.vscode/
